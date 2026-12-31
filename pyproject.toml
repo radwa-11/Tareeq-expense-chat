@@ -1,0 +1,24 @@
+[project]
+name = "expenses"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "Radwa", email = "radwahaliim11@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "rich>=15.0.0",
+    "streamlit>=1.45",
+    "google-genai>=1.30",
+    "pydantic>=2",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+expenses = "expenses:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
